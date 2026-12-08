@@ -1,28 +1,28 @@
 [
   {
-    "id": "2026-12-10_утро_ru_excel",
-    "name": "2026-12-10_утро_ru_excel",
+    "id": "2026-12-09_утро_ru_excel",
+    "name": "2026-12-09_утро_ru_excel",
     "slot": "утро",
     "lang": "ru",
-    "publishAt": "2026-12-10T09:00:00+05:00",
+    "publishAt": "2026-12-09T09:00:00+05:00",
     "video": "v/rf4db75feea5f.mp4",
     "caption": "Ваш бизнес до сих пор в Excel? Смотрите, что будет, если перейти в одну панель.\n\nОстатки, заказы и долги клиентов в одном окне - без формул, которые ломаются, и без сверки по вечерам.\nДелаем панели учёта для магазинов, складов и оптовиков под ваши процессы.\n\nНапишите «ПАНЕЛЬ» в комментариях - пришлём, как это выглядит для вашей ниши.\nTelegram @Basithanov · +998 94 105 99 99 · basithanov.com\n\n#автоматизациябизнеса #складскойучет #crm #ташкент #узбекистан"
   },
   {
-    "id": "2026-12-10_день_uz_bot-buyurtma",
-    "name": "2026-12-10_день_uz_bot-buyurtma",
+    "id": "2026-12-09_день_uz_bot-buyurtma",
+    "name": "2026-12-09_день_uz_bot-buyurtma",
     "slot": "день",
     "lang": "uz",
-    "publishAt": "2026-12-10T13:00:00+05:00",
+    "publishAt": "2026-12-09T13:00:00+05:00",
     "video": "v/rf1fb8300a169.mp4",
     "caption": "Buyurtmalar yo‘qolyaptimi? Telegram-bot ularni o‘zi qabul qiladi.\n\nMijoz qo‘ng‘iroq qilmaydi: menyudan tanlaydi, manzilni yozadi, bot buyurtmani panelga yuboradi va holatini mijozga xabar qiladi.\nKafe, restoran va yetkazib berish xizmatlari uchun botlar va panellar qilamiz.\n\nIzohlarda «NARX» deb yozing - batafsil yozamiz.\nTelegram @Basithanov · +998 94 105 99 99 · basithanov.com\n\n#telegrambot #biznes #avtomatlashtirish #toshkent #uzbekistan"
   },
   {
-    "id": "2026-12-10_вечер_ru_vozvrat-bez-cheka",
-    "name": "2026-12-10_вечер_ru_vozvrat-bez-cheka",
+    "id": "2026-12-09_вечер_ru_vozvrat-bez-cheka",
+    "name": "2026-12-09_вечер_ru_vozvrat-bez-cheka",
     "slot": "вечер",
     "lang": "ru",
-    "publishAt": "2026-12-10T20:00:00+05:00",
+    "publishAt": "2026-12-09T20:00:00+05:00",
     "video": "v/red64b8b2f17f.mp4",
     "caption": "Кассир сделал возврат без чека. Вот что произошло дальше.\n\nСистема проверяет каждую операцию кассы: три возврата без чека за смену - и доступ к возвратам приостановлен, а владелец сразу получает уведомление.\nДелаем антифрод и кассы для сетей услуг и магазинов.\n\nНапишите «ПАНЕЛЬ» в комментариях - покажем, как это работает у вас.\nTelegram @Basithanov · +998 94 105 99 99 · basithanov.com\n\n#антифрод #касса #автоматизациябизнеса #ташкент #узбекистан"
   }
