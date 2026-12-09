@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "2026-12-09_утро_ru_excel",
+    "name": "2026-12-09_утро_ru_excel",
+    "slot": "утро",
+    "lang": "ru",
+    "publishAt": "2026-12-09T09:00:00+05:00",
+    "video": "v/r629cd67f8e99v.mp4",
+    "voiced": true,
+    "at": "2026-12-09T04:20:49.468Z",
+    "ok": true,
+    "mediaId": "18397451371228294",
+    "status": "published"
+  }
+]
