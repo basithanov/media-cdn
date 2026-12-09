@@ -1,7 +1,7 @@
 name: evening-reminder
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "3 18 * * *"
   workflow_dispatch: {}
 permissions:
   contents: read
