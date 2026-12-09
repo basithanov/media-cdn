@@ -9,6 +9,7 @@ const PAGES = 'https://basithanov.github.io/media-cdn';
 const MAX_PER_DAY = 4;
 const MAX_ATTEMPTS = 2;
 const TIMEOUT_MS = 5 * 60 * 1000;
+const LATE_WARN_MIN = 25; // опоздание больше этого - отдельная пометка в Telegram
 const STALE_HOURS = 36; // ролик, просроченный больше чем на 36 ч, не публикуем молча - сообщаем
 
 const read = (f, fallback) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : fallback);
@@ -73,7 +74,9 @@ async function main() {
     if (result.ok) {
       todayCount += 1;
       rmSync(item.video, { force: true });
-      await telegram(`Instagram: опубликован ролик (${item.slot}, ${item.lang}) «${item.name}».`);
+      const lateMin = Math.round(lateHours * 60);
+      const late = lateMin > LATE_WARN_MIN ? ` С ОПОЗДАНИЕМ ${lateMin} мин (таймер GitHub сработал поздно).` : '';
+      await telegram(`Instagram: опубликован ролик (${item.slot}, ${item.lang}) «${item.name}».${late}`);
     } else if (result.uncertain) {
       await telegram(`Instagram: ВНИМАНИЕ, публикация ${item.name} не подтвердилась (${result.error}). Повтор не делаю, проверю ночью.`);
     } else if ((item.attempts || 0) + 1 < MAX_ATTEMPTS) {
