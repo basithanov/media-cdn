@@ -24,5 +24,18 @@
     "ok": true,
     "mediaId": "18293013721294893",
     "status": "published"
+  },
+  {
+    "id": "2026-12-09_вечер_ru_wms-nedostacha",
+    "name": "2026-12-09_вечер_ru_wms-nedostacha",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-09T20:00:00+05:00",
+    "video": "v/rd8483ab21598v.mp4",
+    "voiced": true,
+    "at": "2026-12-09T15:01:48.382Z",
+    "ok": true,
+    "mediaId": "17918204895291483",
+    "status": "published"
   }
 ]
