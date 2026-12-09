@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-12-09_день_uz_bot-buyurtma",
-    "name": "2026-12-09_день_uz_bot-buyurtma",
-    "slot": "день",
-    "lang": "uz",
-    "publishAt": "2026-12-09T13:00:00+05:00",
-    "video": "v/rb8087ee4f743v.mp4",
-    "caption": "Buyurtmalar yo‘qolyaptimi? Telegram-bot ularni o‘zi qabul qiladi.\n\nMijoz qo‘ng‘iroq qilmaydi: menyudan tanlaydi, manzilni yozadi, bot buyurtmani panelga yuboradi va holatini mijozga xabar qiladi.\nKafe, restoran va yetkazib berish xizmatlari uchun botlar va panellar qilamiz.\n\nIzohlarda «NARX» deb yozing - batafsil yozamiz.\nTelegram @Basithanov · +998 94 105 99 99 · basithanov.com\n\n#telegrambot #biznes #avtomatlashtirish #toshkent #uzbekistan",
-    "voiced": true
-  },
-  {
     "id": "2026-12-09_вечер_ru_vozvrat-bez-cheka",
     "name": "2026-12-09_вечер_ru_vozvrat-bez-cheka",
     "slot": "вечер",

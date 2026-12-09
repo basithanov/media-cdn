@@ -11,5 +11,18 @@
     "ok": true,
     "mediaId": "18397451371228294",
     "status": "published"
+  },
+  {
+    "id": "2026-12-09_день_uz_bot-buyurtma",
+    "name": "2026-12-09_день_uz_bot-buyurtma",
+    "slot": "день",
+    "lang": "uz",
+    "publishAt": "2026-12-09T13:00:00+05:00",
+    "video": "v/rb8087ee4f743v.mp4",
+    "voiced": true,
+    "at": "2026-12-09T08:01:33.163Z",
+    "ok": true,
+    "mediaId": "18293013721294893",
+    "status": "published"
   }
 ]
