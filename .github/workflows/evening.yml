@@ -1,7 +1,6 @@
 name: evening-reminder
 on:
-  schedule:
-    - cron: "3 18 * * *"
+  # напоминание шлёт publish-due.mjs (будит cron-job.org); здесь только ручной запуск
   workflow_dispatch: {}
 permissions:
   contents: read

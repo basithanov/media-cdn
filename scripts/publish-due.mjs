@@ -2,6 +2,7 @@
 // Элемент очереди: { id, name, slot, lang, publishAt (ISO с +05:00), video ("v/rXXXX.mp4"), caption }.
 // Результат пишется в queue/published.json; файл ролика удаляется из репо (это делает workflow через git).
 import { readFileSync, writeFileSync, existsSync, rmSync } from 'node:fs';
+import { eveningText, reminderDue, markReminded } from './evening.mjs';
 
 const QUEUE = 'queue/queue.json';
 const DONE = 'queue/published.json';
@@ -89,6 +90,10 @@ async function main() {
     write(DONE, done);
   }
   write(QUEUE, [...keep].sort(byTime));
+  if (reminderDue(now)) {
+    await telegram(eveningText(now));
+    markReminded(now);
+  }
   console.log(JSON.stringify({ due: due.length, remaining: keep.length }));
 }
 
