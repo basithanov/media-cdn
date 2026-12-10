@@ -49,5 +49,17 @@
     "ok": true,
     "mediaId": "18639884812065148",
     "status": "published"
+  },
+  {
+    "id": "2026-12-10_вечер_ru_noir-odin-sum",
+    "name": "2026-12-10_вечер_ru_noir-odin-sum",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-10T18:00:00+05:00",
+    "video": "v/r0e71baa8cb85.mp4",
+    "at": "2026-12-10T13:01:57.667Z",
+    "ok": true,
+    "mediaId": "18129960404515988",
+    "status": "published"
   }
 ]
