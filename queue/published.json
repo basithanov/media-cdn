@@ -61,5 +61,17 @@
     "ok": true,
     "mediaId": "18129960404515988",
     "status": "published"
+  },
+  {
+    "id": "2026-12-11_вечер_ru_noir-chelovek-kotorogo-ne-bylo",
+    "name": "2026-12-11_вечер_ru_noir-chelovek-kotorogo-ne-bylo",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-11T18:00:00+05:00",
+    "video": "v/r7746ba96a279.mp4",
+    "at": "2026-12-11T13:01:33.207Z",
+    "ok": true,
+    "mediaId": "18460095724193509",
+    "status": "published"
   }
 ]
