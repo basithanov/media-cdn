@@ -73,5 +73,17 @@
     "ok": true,
     "mediaId": "18460095724193509",
     "status": "published"
+  },
+  {
+    "id": "2026-12-12_вечер_ru_noir-propavshaya-partiya",
+    "name": "2026-12-12_вечер_ru_noir-propavshaya-partiya",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-12T18:00:00+05:00",
+    "video": "v/r4092001bd449.mp4",
+    "at": "2026-12-12T13:02:05.282Z",
+    "ok": true,
+    "mediaId": "18119926415041874",
+    "status": "published"
   }
 ]
