@@ -85,5 +85,17 @@
     "ok": true,
     "mediaId": "18119926415041874",
     "status": "published"
+  },
+  {
+    "id": "2026-12-13_вечер_ru_noir-posledniy-zvonok",
+    "name": "2026-12-13_вечер_ru_noir-posledniy-zvonok",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-13T18:00:00+05:00",
+    "video": "v/raa24c1320ce8.mp4",
+    "at": "2026-12-13T13:01:33.931Z",
+    "ok": true,
+    "mediaId": "17997591573062693",
+    "status": "published"
   }
 ]
