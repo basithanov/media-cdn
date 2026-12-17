@@ -133,5 +133,17 @@
     "ok": true,
     "mediaId": "17963116554317138",
     "status": "published"
+  },
+  {
+    "id": "2026-12-17_вечер_ru_noir-klyuch-ot-sklada",
+    "name": "2026-12-17_вечер_ru_noir-klyuch-ot-sklada",
+    "slot": "вечер",
+    "lang": "ru",
+    "publishAt": "2026-12-17T18:00:00+05:00",
+    "video": "v/r29e474540884.mp4",
+    "at": "2026-12-17T13:01:34.033Z",
+    "ok": true,
+    "mediaId": "18114080396266397",
+    "status": "published"
   }
 ]
